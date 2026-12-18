@@ -5,12 +5,15 @@
     <AttributeList>
       <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
   <Section Name="None">
+    <Member Name="IO" Datatype="Struct">
+      <Member Name="Entrada" Datatype="Bool" />
+    </Member>
+    <Member Name="Simulacion" Datatype="Struct">
+      <Member Name="Forzar_Fallo" Datatype="Bool" />
+    </Member>
     <Member Name="Estado" Datatype="Struct">
       <Member Name="Detectando" Datatype="Bool" />
-    </Member>
-    <Member Name="Alarma" Datatype="Struct">
-      <Member Name="Activa" Datatype="Bool" />
-      <Member Name="Reconocida" Datatype="Bool" />
+      <Member Name="Alarma" Datatype="Bool" />
     </Member>
   </Section>
 </Sections></Interface>
