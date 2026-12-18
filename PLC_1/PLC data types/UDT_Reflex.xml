@@ -11,7 +11,6 @@
     <Member Name="Alarma" Datatype="Struct">
       <Member Name="Activa" Datatype="Bool" />
       <Member Name="Reconocida" Datatype="Bool" />
-      <Member Name="d" Datatype="Bool" />
     </Member>
   </Section>
 </Sections></Interface>
